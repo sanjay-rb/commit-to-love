@@ -14,7 +14,7 @@ This project is a GitHub Action that generates a daily love riddle and commits i
 
 ## Prerequisites
 
-- Python 3.x
+- Python 3.14
 - OpenAI API key
 - Telegram bot token and chat ID
 

@@ -12,11 +12,11 @@ jobs:
             # Checkout the repository
             - uses: actions/checkout@v4
 
-            # Set up Python (if needed for future enhancements)
+            # Set up Python
             - name: Set up Python
-              uses: actions/setup-python@v4
+              uses: actions/setup-python@v5
               with:
-                  python-version: "3.12.3"
+                  python-version: "3.14"
 
             # Install dependencies (if any)
             - name: Install dependencies
